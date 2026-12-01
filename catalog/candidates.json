@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "whirlpool-wdt730-catalog-p17",
+      "title": "Whirlpool WDT730PAHZ0 repair parts list, upper rack on page 17",
+      "url": "https://www.whirlpool.com/content/dam/global/documents/202301/repair-parts-list-w11173279-revd.pdf#page=17",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "whirlpool-wdt730-catalog-p19",
+      "title": "Whirlpool WDT730PAHZ0 repair parts list, lower rack on page 19",
+      "url": "https://www.whirlpool.com/content/dam/global/documents/202301/repair-parts-list-w11173279-revd.pdf#page=19",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "whirlpool-parts-w11836636",
+      "title": "Whirlpool Parts lower rack W11836636 and roller note",
+      "url": "https://www.whirlpoolparts.com/PartDetail/Lower-Dishrack-Assembly/W11836636/5070894",
+      "kind": "retailer"
+    },
+    {
+      "id": "whirlpool-parts-wpw10082868",
+      "title": "Whirlpool Parts lower rack roller WPW10082868",
+      "url": "https://www.whirlpoolparts.com/PartDetail/Dishrack-Roller/WPW10082868/1446953",
+      "kind": "retailer"
+    },
+    {
+      "id": "whirlpool-parts-wdt730-rack",
+      "title": "Whirlpool Parts dishrack catalog for WDT730PAHZ0",
+      "url": "https://www.whirlpoolparts.com/Shop-For-Parts/a9b5d2325513-x7261636b/Rack-Model-WDT730PAHZ0-Whirlpool-Dishwasher-Parts",
+      "kind": "retailer"
+    },
+    {
+      "id": "whirlpool-parts-w10712395",
+      "title": "Whirlpool Parts upper rack adjuster kit W10712395",
+      "url": "https://www.whirlpoolparts.com/PartDetail/Rack-Adjuster/3516330",
+      "kind": "retailer"
+    },
+    {
+      "id": "whirlpool-wdp540-catalog-p13",
+      "title": "Whirlpool WDP540HAMZ0 repair parts list, washarm and motor on page 13",
+      "url": "https://www.whirlpool.com/content/dam/global/documents/202404/repair-parts-list-w11637326-revc.pdf#page=13",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "whirlpool-parts-wdp540hamz0",
+      "title": "Whirlpool Parts catalog for WDP540HAMZ0",
+      "url": "https://www.whirlpoolparts.com/Shop-For-Parts/d2454263/Model-WDP540HAMZ0-Parts",
+      "kind": "retailer"
+    },
+    {
+      "id": "whirlpool-parts-wpw10491331",
+      "title": "Whirlpool Parts lower spray arm WPW10491331 and support note",
+      "url": "https://www.whirlpoolparts.com/PartDetail/Lower-Wash-Arm/WPW10491331/2312843",
+      "kind": "retailer"
+    },
+    {
+      "id": "whirlpool-parts-wpw10455271",
+      "title": "Whirlpool Parts outlet cover WPW10455271, seller item 4447086",
+      "url": "https://www.whirlpoolparts.com/PartDetail/Pump-Housing/WPW10455271/4447086",
+      "kind": "retailer"
+    },
+    {
+      "id": "sears-kenmore-6651684993-rack",
+      "title": "Sears PartsDirect dishrack diagram for Kenmore 665.1684993",
+      "url": "https://www.searspartsdirect.com/model/1d5sfsklww-000582/kenmore-6651684993-dishwasher-parts",
+      "kind": "retailer"
+    },
+    {
+      "id": "repair-clinic-kenmore-6651684993-rack",
+      "title": "Repair Clinic dishrack catalog for Kenmore 665.1684993",
+      "url": "https://www.repairclinic.com/ProductDetail/172262/c32",
+      "kind": "retailer"
+    },
+    {
+      "id": "whirlpool-parts-w11838893",
+      "title": "Whirlpool Parts upper dishrack W11838893 and roller note",
+      "url": "https://www.whirlpoolparts.com/PartDetail/Upper-Dishrack-Assembly/W11838893/5071400",
+      "kind": "retailer"
+    }
+  ],
+  "models": [
+    { "id": "whirlpool:WDT730PAHZ0", "brand": "Whirlpool", "number": "WDT730PAHZ0", "category": "dishwasher" },
+    { "id": "whirlpool:WDP540HAMZ0", "brand": "Whirlpool", "number": "WDP540HAMZ0", "category": "dishwasher" },
+    { "id": "kenmore:6651684993", "brand": "Kenmore", "number": "665.1684993", "category": "dishwasher" }
+  ],
+  "parts": [
+    { "id": "whirlpool:W10525646", "brand": "Whirlpool", "number": "W10525646", "name": "Original lower rack assembly" },
+    { "id": "whirlpool:W11836636", "brand": "Whirlpool", "number": "W11836636", "name": "Lower rack assembly without rollers" },
+    { "id": "whirlpool:W10082868", "brand": "Whirlpool", "number": "W10082868", "name": "Original lower rack roller assembly" },
+    { "id": "whirlpool:WPW10082868", "brand": "Whirlpool", "number": "WPW10082868", "name": "Lower rack roller assembly" },
+    { "id": "whirlpool:W10350375", "brand": "Whirlpool", "number": "W10350375", "name": "Original upper rack adjuster" },
+    { "id": "whirlpool:W10712395", "brand": "Whirlpool", "number": "W10712395", "name": "Upper rack adjuster kit for both sides" },
+    { "id": "whirlpool:W10491331", "brand": "Whirlpool", "number": "W10491331", "name": "Earlier lower spray arm number" },
+    { "id": "whirlpool:WPW10491331", "brand": "Whirlpool", "number": "WPW10491331", "name": "Gearless lower spray arm" },
+    { "id": "whirlpool:W10455271", "brand": "Whirlpool", "number": "W10455271", "name": "Earlier outlet cover number" },
+    { "id": "whirlpool:WPW10455271", "brand": "Whirlpool", "number": "WPW10455271", "name": "Outlet cover and spray arm support" },
+    { "id": "kenmore:3372830", "brand": "Kenmore", "number": "3372830", "name": "Original upper rack assembly" },
+    { "id": "whirlpool:W11169039", "brand": "Whirlpool", "number": "W11169039", "name": "Earlier upper rack assembly" },
+    { "id": "whirlpool:W11838893", "brand": "Whirlpool", "number": "W11838893", "name": "Upper rack assembly" }
+  ],
+  "replacements": [
+    { "from": "whirlpool:W10525646", "to": "whirlpool:W11836636", "evidence": ["whirlpool-parts-w11836636"] },
+    { "from": "whirlpool:W10082868", "to": "whirlpool:WPW10082868", "evidence": ["whirlpool-parts-wpw10082868"] },
+    { "from": "whirlpool:W10350375", "to": "whirlpool:W10712395", "evidence": ["whirlpool-parts-w10712395"] },
+    { "from": "whirlpool:W10491331", "to": "whirlpool:WPW10491331", "evidence": ["whirlpool-parts-wpw10491331"] },
+    { "from": "whirlpool:W10455271", "to": "whirlpool:WPW10455271", "evidence": ["whirlpool-parts-wpw10455271"] },
+    { "from": "kenmore:3372830", "to": "whirlpool:W11169039", "evidence": ["sears-kenmore-6651684993-rack"] },
+    { "from": "whirlpool:W11169039", "to": "whirlpool:W11838893", "evidence": ["whirlpool-parts-w11838893"] }
+  ],
+  "cases": [
+    {
+      "id": "whirlpool-wdt730pahz0-lower-rack",
+      "model": "whirlpool:WDT730PAHZ0",
+      "revision": null,
+      "component": "lower-rack",
+      "title": "Replace the lower rack on a Whirlpool WDT730PAHZ0",
+      "part": "whirlpool:W11836636",
+      "legacy": ["whirlpool:W10525646"],
+      "evidence": ["whirlpool-wdt730-catalog-p19", "whirlpool-parts-wdt730-rack", "whirlpool-parts-w11836636"],
+      "exclusions": [],
+      "questions": [
+        {
+          "id": "lower-roller-condition",
+          "prompt": "Are the lower rack rollers all present and in usable condition?",
+          "options": [
+            { "value": "reusable", "label": "Yes, all the rollers can be reused" },
+            { "value": "missing-or-damaged", "label": "One or more are missing or damaged" },
+            { "value": "unknown", "label": "I’m not sure" }
+          ],
+          "unknownMessage": "The replacement rack comes without rollers. Check how many of the existing roller assemblies are usable before ordering."
+        }
+      ],
+      "requirements": [
+        {
+          "type": "reuse",
+          "label": "Transfer the usable roller assemblies from the old lower rack.",
+          "when": { "lower-roller-condition": "reusable" },
+          "evidence": ["whirlpool-parts-w11836636"]
+        },
+        {
+          "type": "kit",
+          "part": "whirlpool:WPW10082868",
+          "label": "Order a replacement roller assembly for each missing or damaged assembly.",
+          "when": { "lower-roller-condition": "missing-or-damaged" },
+          "evidence": ["whirlpool-wdt730-catalog-p19", "whirlpool-parts-w11836636", "whirlpool-parts-wpw10082868"]
+        }
+      ],
+      "blocks": []
+    },
+    {
+      "id": "whirlpool-wdt730pahz0-upper-rack-adjuster",
+      "model": "whirlpool:WDT730PAHZ0",
+      "revision": null,
+      "component": "upper-rack-adjuster",
+      "title": "Replace the upper rack adjuster on a Whirlpool WDT730PAHZ0",
+      "part": "whirlpool:W10712395",
+      "legacy": ["whirlpool:W10350375"],
+      "evidence": ["whirlpool-wdt730-catalog-p17", "whirlpool-parts-wdt730-rack", "whirlpool-parts-w10712395"],
+      "exclusions": [],
+      "questions": [],
+      "requirements": [],
+      "blocks": []
+    },
+    {
+      "id": "whirlpool-wdp540hamz0-lower-spray-arm",
+      "model": "whirlpool:WDP540HAMZ0",
+      "revision": null,
+      "component": "lower-spray-arm",
+      "title": "Replace the lower spray arm on a Whirlpool WDP540HAMZ0",
+      "part": "whirlpool:WPW10491331",
+      "legacy": ["whirlpool:W10491331"],
+      "evidence": ["whirlpool-wdp540-catalog-p13", "whirlpool-parts-wdp540hamz0", "whirlpool-parts-wpw10491331"],
+      "exclusions": [],
+      "questions": [
+        {
+          "id": "spray-arm-style",
+          "prompt": "Is the existing lower spray arm the original geared style or the newer gearless style?",
+          "options": [
+            { "value": "geared", "label": "Original geared style" },
+            { "value": "gearless", "label": "Newer gearless style" },
+            { "value": "unknown", "label": "I’m not sure" }
+          ],
+          "unknownMessage": "Confirm the existing spray arm style with the seller. A switch from geared to gearless needs an additional support."
+        }
+      ],
+      "requirements": [
+        {
+          "type": "kit",
+          "part": "whirlpool:WPW10455271",
+          "label": "Add the support when switching from the original geared arm to the gearless replacement.",
+          "when": { "spray-arm-style": "geared" },
+          "evidence": ["whirlpool-parts-wpw10491331", "whirlpool-parts-wpw10455271"]
+        }
+      ],
+      "blocks": []
+    },
+    {
+      "id": "kenmore-6651684993-upper-rack",
+      "model": "kenmore:6651684993",
+      "revision": null,
+      "component": "upper-rack",
+      "title": "Replace the upper rack on a Kenmore 665.1684993",
+      "part": "whirlpool:W11838893",
+      "legacy": ["kenmore:3372830", "whirlpool:W11169039"],
+      "evidence": ["sears-kenmore-6651684993-rack", "repair-clinic-kenmore-6651684993-rack", "whirlpool-parts-w11838893"],
+      "exclusions": [],
+      "questions": [
+        {
+          "id": "rack-style",
+          "prompt": "Can your current upper rack move up or down to change its height?",
+          "options": [
+            { "value": "non-adjustable", "label": "No, the rack stays at one height" },
+            { "value": "adjustable", "label": "Yes, the rack height is adjustable" },
+            { "value": "unknown", "label": "I’m not sure" }
+          ],
+          "unknownMessage": "Check whether the rack has height-adjustment controls. The answer determines which roller guidance applies."
+        },
+        {
+          "id": "roller-condition",
+          "prompt": "Are the rollers on the old rack all present and in usable condition?",
+          "options": [
+            { "value": "reusable", "label": "Yes, all the rollers can be reused" },
+            { "value": "missing-or-damaged", "label": "One or more are missing or damaged" },
+            { "value": "unknown", "label": "I’m not sure" }
+          ],
+          "when": { "rack-style": "non-adjustable" },
+          "unknownMessage": "Check the old rack rollers. The replacement rack needs those rollers to line up with the rear water tube."
+        }
+      ],
+      "requirements": [
+        {
+          "type": "reuse",
+          "label": "Transfer the rollers from your old fixed-height rack so the rear water tube lines up.",
+          "when": { "rack-style": "non-adjustable", "roller-condition": "reusable" },
+          "evidence": ["whirlpool-parts-w11838893"]
+        }
+      ],
+      "blocks": [
+        {
+          "when": { "rack-style": "non-adjustable", "roller-condition": "missing-or-damaged" },
+          "message": "Your fixed-height rack needs the original roller style. Confirm compatible replacement rollers with the seller before ordering the rack.",
+          "evidence": ["whirlpool-parts-w11838893"]
+        },
+        {
+          "when": { "rack-style": "adjustable" },
+          "message": "The rack is listed for this model. Confirm what roller hardware to keep or order with your adjustable rack before buying.",
+          "evidence": ["repair-clinic-kenmore-6651684993-rack", "whirlpool-parts-w11838893"]
+        }
+      ]
+    }
+  ],
+  "listings": [
+    { "part": "whirlpool:W11836636", "source": "whirlpool-parts-w11836636", "availability": "check-seller", "checkedAt": "2026-12-01T03:28:01Z" },
+    { "part": "whirlpool:WPW10082868", "source": "whirlpool-parts-wpw10082868", "availability": "check-seller", "checkedAt": "2026-12-01T03:28:01Z" },
+    { "part": "whirlpool:W10712395", "source": "whirlpool-parts-w10712395", "availability": "check-seller", "checkedAt": "2026-12-01T03:28:01Z" },
+    { "part": "whirlpool:WPW10491331", "source": "whirlpool-parts-wpw10491331", "availability": "check-seller", "checkedAt": "2026-12-01T03:28:01Z" },
+    { "part": "whirlpool:WPW10455271", "source": "whirlpool-parts-wpw10455271", "availability": "check-seller", "checkedAt": "2026-12-01T03:28:01Z" },
+    { "part": "whirlpool:W11838893", "source": "whirlpool-parts-w11838893", "availability": "check-seller", "checkedAt": "2026-12-01T03:28:01Z" }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "groups": [
+    {
+      "models": [
+        "WDP540HAMB0",
+        "WDP540HAMW0",
+        "WDP540HAMZ0"
+      ],
+      "source": {
+        "id": "whirlpool-w11637326-rev-c",
+        "title": "Whirlpool repair parts list W11637326 Rev. C (models p. 1; upper rack p. 17)",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/202404/repair-parts-list-w11637326-revc.pdf#page=17",
+        "kind": "manufacturer"
+      },
+      "oldPart": "W10826746"
+    },
+    {
+      "models": [
+        "WDP540HAMB2",
+        "WDP540HAMW2",
+        "WDP540HAMZ2"
+      ],
+      "source": {
+        "id": "whirlpool-w11676157-rev-a",
+        "title": "Whirlpool repair parts list W11676157 Rev. A (models p. 1; upper rack p. 17)",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/202305/repair-parts-list-w11676157-reva.pdf#page=17",
+        "kind": "manufacturer"
+      },
+      "oldPart": "W10826746"
+    },
+    {
+      "models": [
+        "WDT540HAMZ0"
+      ],
+      "source": {
+        "id": "whirlpool-w11637606-rev-a",
+        "title": "Whirlpool repair parts list W11637606 Rev. A (models p. 1; upper rack p. 17)",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/202210/repair-parts-list-w11637606-reva.pdf#page=17",
+        "kind": "manufacturer"
+      },
+      "oldPart": "W10826746"
+    },
+    {
+      "models": [
+        "WDT540HAMZ4"
+      ],
+      "source": {
+        "id": "whirlpool-w11688349-rev-b",
+        "title": "Whirlpool repair parts list W11688349 Rev. B (models p. 1; upper rack p. 17)",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/202404/repair-parts-list-w11688349-revb.pdf#page=17",
+        "kind": "manufacturer"
+      },
+      "oldPart": "W10826746"
+    },
+    {
+      "models": [
+        "WDF520PADB5",
+        "WDF520PADW5",
+        "WDF520PADM5"
+      ],
+      "source": {
+        "id": "whirlpool-w10835154-rev-a",
+        "title": "Whirlpool repair parts list W10835154 Rev. A (models p. 1; upper rack p. 19)",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201510/parts-list-W10835154-RevA.pdf#page=19",
+        "kind": "manufacturer"
+      },
+      "oldPart": "W10164198"
+    },
+    {
+      "models": [
+        "WDF520PADB0",
+        "WDF520PADW0",
+        "WDF520PADM0"
+      ],
+      "source": {
+        "id": "whirlpool-w10731947-rev-a",
+        "title": "Whirlpool repair parts list W10731947 Rev. A (models p. 1; upper rack p. 19)",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201408/parts-list-W10731947-RevA.pdf#page=19",
+        "kind": "manufacturer"
+      },
+      "oldPart": "W10164198"
+    },
+    {
+      "models": [
+        "WDF520PADB3",
+        "WDF520PADW3",
+        "WDF520PADM3"
+      ],
+      "source": {
+        "id": "whirlpool-w10754382-rev-b",
+        "title": "Whirlpool repair parts list W10754382 Rev. B (models p. 1; upper rack p. 19)",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201411/parts-list-W10754382-RevB.pdf#page=19",
+        "kind": "manufacturer"
+      },
+      "oldPart": "W10164198"
+    },
+    {
+      "models": [
+        "WDF310PAAB2",
+        "WDF310PAAW2",
+        "WDF310PAAT2",
+        "WDF310PAAD2",
+        "WDF310PAAS2"
+      ],
+      "source": {
+        "id": "whirlpool-w10558099-rev-a",
+        "title": "Whirlpool repair parts list W10558099 Rev. A (models p. 1; upper rack p. 19)",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201212/parts-list-W10558099-RevA.pdf#page=19",
+        "kind": "manufacturer"
+      },
+      "oldPart": "W10164198"
+    }
+  ]
+}

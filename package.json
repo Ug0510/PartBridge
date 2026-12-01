@@ -1,0 +1,24 @@
+{
+  "name": "partbridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "preview": "python3 -m http.server --bind 127.0.0.1 --directory dist",
+    "build": "node tools/build.mjs",
+    "store": "node tools/build-store.mjs",
+    "test:browser": "playwright test",
+    "benchmark": "node tools/benchmark.mjs"
+  },
+  "dependencies": {
+    "@relate/relate": "1.4.0",
+    "@relate/relate-wasm": "1.4.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  }
+}

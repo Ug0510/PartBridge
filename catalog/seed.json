@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "repair-clinic-kenmore-6651684991-rack",
+      "title": "Repair Clinic dishrack catalog for Kenmore 665.1684991",
+      "url": "https://www.repairclinic.com/ProductDetail/176070/c32",
+      "kind": "retailer"
+    },
+    {
+      "id": "dey-kenmore-6651684991-rack",
+      "title": "Dey Appliance Parts catalog for Kenmore 665.1684991, dishrack item 101",
+      "url": "https://www.deyparts.com/lookup/311962/2333425",
+      "kind": "retailer"
+    },
+    {
+      "id": "whirlpool-parts-w11838893",
+      "title": "Whirlpool Parts upper dishrack W11838893 and roller note",
+      "url": "https://www.whirlpoolparts.com/PartDetail/Upper-Dishrack-Assembly/W11838893/5071400",
+      "kind": "retailer"
+    },
+    {
+      "id": "dacor-ed30-catalog-p9",
+      "title": "Dacor Technical Service ED/ID30 parts catalog, upper rack notes on page 9",
+      "url": "https://www.dacorparts.com/content/DacorLookups/ED30%20ID30.pdf#page=9",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "sears-dacor-106543-01",
+      "title": "Sears PartsDirect listing for Dacor rack assembly 106543-01",
+      "url": "https://www.searspartsdirect.com/product/4c8a03m1sy-0022-432/id-106543-01",
+      "kind": "retailer"
+    },
+    {
+      "id": "repair-clinic-dacor-106544",
+      "title": "Repair Clinic Dacor rack and retrofit kit listings",
+      "url": "https://www.repairclinic.com/ProductDetail/867386/c32",
+      "kind": "retailer"
+    }
+  ],
+  "models": [
+    { "id": "kenmore:6651684991", "brand": "Kenmore", "number": "665.1684991", "category": "dishwasher" },
+    { "id": "dacor:ED30", "brand": "Dacor", "number": "ED30", "category": "dishwasher" }
+  ],
+  "parts": [
+    { "id": "whirlpool:W11838893", "brand": "Whirlpool", "number": "W11838893", "name": "Upper rack assembly" },
+    { "id": "whirlpool:W11169039", "brand": "Whirlpool", "number": "W11169039", "name": "Earlier upper rack assembly" },
+    { "id": "dacor:106543-01", "brand": "Dacor", "number": "106543-01", "name": "Upper rack assembly with slides" },
+    { "id": "dacor:106544", "brand": "Dacor", "number": "106544", "name": "Upper rack retrofit kit" },
+    { "id": "dacor:100979", "brand": "Dacor", "number": "100979", "name": "Later-version upper rack" }
+  ],
+  "replacements": [
+    {
+      "from": "whirlpool:W11169039",
+      "to": "whirlpool:W11838893",
+      "evidence": ["whirlpool-parts-w11838893"]
+    }
+  ],
+  "cases": [
+    {
+      "id": "kenmore-6651684991-upper-rack",
+      "model": "kenmore:6651684991",
+      "revision": null,
+      "component": "upper-rack",
+      "title": "Replace the upper rack on a Kenmore 665.1684991",
+      "part": "whirlpool:W11838893",
+      "legacy": ["whirlpool:W11169039"],
+      "evidence": ["repair-clinic-kenmore-6651684991-rack", "dey-kenmore-6651684991-rack", "whirlpool-parts-w11838893"],
+      "exclusions": [],
+      "questions": [
+        {
+          "id": "rack-style",
+          "prompt": "Can your current upper rack move up or down to change its height?",
+          "options": [
+            { "value": "non-adjustable", "label": "No, the rack stays at one height" },
+            { "value": "adjustable", "label": "Yes, the rack height is adjustable" },
+            { "value": "unknown", "label": "I’m not sure" }
+          ],
+          "unknownMessage": "Check whether the rack has height-adjustment controls. The answer determines which roller guidance applies."
+        },
+        {
+          "id": "roller-condition",
+          "prompt": "Are the rollers on the old rack all present and in usable condition?",
+          "options": [
+            { "value": "reusable", "label": "Yes, all the rollers can be reused" },
+            { "value": "missing-or-damaged", "label": "One or more are missing or damaged" },
+            { "value": "unknown", "label": "I’m not sure" }
+          ],
+          "when": { "rack-style": "non-adjustable" },
+          "unknownMessage": "Check the old rack rollers. The replacement rack needs those rollers to line up with the rear water tube."
+        }
+      ],
+      "requirements": [
+        {
+          "type": "reuse",
+          "label": "Transfer the rollers from your old fixed-height rack so the rear water tube lines up.",
+          "when": { "rack-style": "non-adjustable", "roller-condition": "reusable" },
+          "evidence": ["whirlpool-parts-w11838893"]
+        }
+      ],
+      "blocks": [
+        {
+          "when": { "rack-style": "non-adjustable", "roller-condition": "missing-or-damaged" },
+          "message": "Your fixed-height rack needs the original roller style. Confirm compatible replacement rollers with the seller before ordering the rack.",
+          "evidence": ["whirlpool-parts-w11838893"]
+        },
+        {
+          "when": { "rack-style": "adjustable" },
+          "message": "The rack is listed for this model. Confirm what roller hardware to keep or order with your adjustable rack before buying.",
+          "evidence": ["repair-clinic-kenmore-6651684991-rack", "whirlpool-parts-w11838893"]
+        }
+      ]
+    },
+    {
+      "id": "dacor-ed30-a-upper-rack",
+      "model": "dacor:ED30",
+      "revision": "A",
+      "component": "upper-rack",
+      "title": "Replace the upper rack on a Dacor ED30 revision A",
+      "part": "dacor:106543-01",
+      "legacy": [],
+      "evidence": ["dacor-ed30-catalog-p9"],
+      "exclusions": [{ "part": "dacor:100979", "evidence": ["dacor-ed30-catalog-p9"] }],
+      "questions": [
+        {
+          "id": "prior-retrofit",
+          "prompt": "Have the upper rack and slides been replaced together before?",
+          "options": [
+            { "value": "original", "label": "No, the rack and slides are original" },
+            { "value": "replaced", "label": "Yes, the rack and slides were replaced together" },
+            { "value": "unknown", "label": "I’m not sure" }
+          ],
+          "unknownMessage": "Confirm whether the rack and slides were previously replaced together. The answer determines whether you need the retrofit kit."
+        }
+      ],
+      "requirements": [
+        {
+          "type": "kit",
+          "part": "dacor:106544",
+          "label": "Add the retrofit kit when the rack and slides are original.",
+          "when": { "prior-retrofit": "original" },
+          "evidence": ["dacor-ed30-catalog-p9"]
+        }
+      ],
+      "blocks": []
+    },
+    {
+      "id": "dacor-ed30-b-upper-rack",
+      "model": "dacor:ED30",
+      "revision": "B",
+      "component": "upper-rack",
+      "title": "Replace the upper rack on a Dacor ED30 revision B",
+      "part": "dacor:106543-01",
+      "legacy": [],
+      "evidence": ["dacor-ed30-catalog-p9"],
+      "exclusions": [{ "part": "dacor:100979", "evidence": ["dacor-ed30-catalog-p9"] }],
+      "questions": [
+        {
+          "id": "prior-retrofit",
+          "prompt": "Have the upper rack and slides been replaced together before?",
+          "options": [
+            { "value": "original", "label": "No, the rack and slides are original" },
+            { "value": "replaced", "label": "Yes, the rack and slides were replaced together" },
+            { "value": "unknown", "label": "I’m not sure" }
+          ],
+          "unknownMessage": "Confirm whether the rack and slides were previously replaced together. The answer determines whether you need the retrofit kit."
+        }
+      ],
+      "requirements": [
+        {
+          "type": "kit",
+          "part": "dacor:106544",
+          "label": "Add the retrofit kit when the rack and slides are original.",
+          "when": { "prior-retrofit": "original" },
+          "evidence": ["dacor-ed30-catalog-p9"]
+        }
+      ],
+      "blocks": []
+    }
+  ],
+  "listings": [
+    { "part": "whirlpool:W11838893", "source": "whirlpool-parts-w11838893", "availability": "check-seller", "checkedAt": "2026-12-01T03:28:01Z" },
+    { "part": "dacor:106543-01", "source": "sears-dacor-106543-01", "availability": "unavailable", "checkedAt": "2026-12-01T03:28:01Z" },
+    { "part": "dacor:106544", "source": "repair-clinic-dacor-106544", "availability": "check-seller", "checkedAt": "2026-12-01T03:28:01Z" }
+  ]
+}

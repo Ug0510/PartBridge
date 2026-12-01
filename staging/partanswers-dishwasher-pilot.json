@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "provider": "PartAnswers",
+  "accessDocumentation": "https://partanswers.com/api/",
+  "apiSpecification": "https://partanswers.com/api/openapi.json",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "adaptation": "Selected exact model/part pairs and original source fields; added PartBridge review status.",
+  "candidates": [
+    {
+      "status": "quarantined",
+      "requestedModel": "LDT7797ST",
+      "partNumber": "MHA63252801",
+      "category": "dishwasher-rack",
+      "partBrand": "LG",
+      "exactModelListed": true,
+      "review": "Confirm exact model and revision, part function, exclusions and required companion parts from original documentation.",
+      "apiUrl": "https://partanswers.com/api/v1/parts/MHA63252801",
+      "pageUrl": "https://partanswers.com/appliances/parts/mha63252801/",
+      "attribution": "PartAnswers (partanswers.com)",
+      "originalFitSource": {
+        "url": "https://www.lgparts.com/products/mha63252801",
+        "store": "LG Parts",
+        "readDate": "2026-10-30",
+        "listMayBeIncomplete": false
+      }
+    },
+    {
+      "status": "quarantined",
+      "requestedModel": "DW80B6060UG/AA",
+      "partNumber": "DD66-00078A",
+      "category": "dishwasher-rack",
+      "partBrand": "Samsung",
+      "exactModelListed": true,
+      "review": "Confirm exact model and revision, part function, exclusions and required companion parts from original documentation.",
+      "apiUrl": "https://partanswers.com/api/v1/parts/DD66-00078A",
+      "pageUrl": "https://partanswers.com/appliances/parts/dd66-00078a/",
+      "attribution": "PartAnswers (partanswers.com)",
+      "originalFitSource": {
+        "url": "https://www.samsungparts.com/products/dd66-00078a",
+        "store": "Samsung Parts",
+        "readDate": "2026-10-30",
+        "listMayBeIncomplete": false
+      }
+    }
+  ],
+  "retrievedAt": "2026-12-01T03:29:39.095Z"
+}

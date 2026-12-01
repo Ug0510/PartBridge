@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#edf5ff">
+<title>PartBridge — Appliance part finder</title>
+<meta name="description" content="Look up a dishwasher part, check what fits your model and find out what to keep from the old assembly.">
+<link rel="preload" href="./assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/dishwasher-study.webp" as="image">
+<link rel="stylesheet" href="./home.css"><link rel="stylesheet" href="./story.css">
+<script src="./home.js" defer></script><script type="module" src="./story.js"></script>
+</head><body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+<div class="mast-inner">
+<a href="#main" class="brand" aria-label="PartBridge homepage"><span class="pb-mark" aria-hidden="true"><i></i><i></i></span>PartBridge</a>
+<nav class="mast-nav" aria-label="Main navigation"><a href="#how">How it works</a><a href="#finder" data-start-example>Example repair</a></nav>
+<a class="nav-cta" href="#finder">Part finder <span class="launch-icon" aria-hidden="true"></span></a>
+</div></header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-wash" aria-hidden="true"></div>
+<div class="studio">
+<div class="studio-plane"><img class="assembly" src="./assets/dishwasher-study.webp" width="1536" height="1024" alt="Exploded illustration of a dishwasher with the upper rack and its rollers lifted out."><img class="macro" src="./assets/roller-detail.webp" width="1400" height="1050" alt="Illustrative close-up of a blue roller on the side of a dishwasher rack." hidden></div>
+<div class="inspection-lens" aria-hidden="true"></div>
+<button class="hotspot" type="button" aria-label="Inspect the rack roller" title="Inspect the rack roller"><span class="pin-plus" aria-hidden="true"></span><span class="pin-label">Rack roller</span></button>
+</div>
+<div class="hero-inner">
+<div class="hero-copy">
+<p class="category"><span class="category-glyph" aria-hidden="true"></span>Appliance part finder</p>
+<h1 id="hero-title"><span class="headline-line"><span>One part.</span></span><span class="headline-line"><span>A <em>second life.</em></span></span></h1>
+<p class="hero-intro">Find the right replacement for your dishwasher. See what fits, what to buy, and what you can keep.</p>
+<div class="hero-actions"><a class="btn-primary" href="#finder">Find my part <span class="launch-icon" aria-hidden="true"></span></a><a class="text-action" href="#how"><span class="down-disc" aria-hidden="true">↓</span>Explore the guide</a></div>
+</div>
+</div>
+<div class="hero-foot"><a class="scroll-prompt" href="#how"><span class="scroll-track" aria-hidden="true"></span>Scroll to explore</a>
+<div class="view-controls" role="group" aria-label="Illustration view"><button type="button" data-view="assembly" aria-pressed="true"><span class="view-dot"></span>Assembly</button><button type="button" data-view="detail" aria-pressed="false"><span class="view-dot"></span>Roller detail</button></div></div>
+</section>
+<section class="pb-guide" id="how" aria-labelledby="pb-guide-title">
+  <div class="pb-guide-inner">
+    <figure class="pb-detail">
+      <div class="pb-detail-canvas">
+        <img src="assets/roller-detail.webp" alt="An appliance rack roller shown in close-up" width="1200" height="1000" loading="lazy" decoding="async">
+      </div>
+      <figcaption><span>Dishwasher rack roller</span><span>Illustrated detail</span></figcaption>
+    </figure>
+    <div class="pb-guide-copy">
+      <p class="pb-kicker">How it works</p>
+      <h2 id="pb-guide-title">A small detail makes the difference.</h2>
+      <p class="pb-intro">Two racks can look alike and use different hardware. Here’s how one repair comes together.</p>
+      <div class="pb-tabs" role="tablist" aria-label="Steps to check an upper rack">
+        <button role="tab" aria-controls="pb-panel-identify" aria-selected="true" id="pb-tab-identify" type="button">Identify</button>
+        <button role="tab" aria-controls="pb-panel-check" aria-selected="false" tabindex="-1" id="pb-tab-check" type="button">Check</button>
+        <button role="tab" aria-controls="pb-panel-reuse" aria-selected="false" tabindex="-1" id="pb-tab-reuse" type="button">Reuse</button>
+      </div>
+      <div class="pb-panels">
+        <div id="pb-panel-identify" role="tabpanel" aria-labelledby="pb-tab-identify" tabindex="0">
+          <h3>Start with the model label.</h3>
+          <p>Open the dishwasher door and check the inside edge for the full model number. Include the final digits when you search.</p>
+        </div>
+        <div id="pb-panel-check" role="tabpanel" aria-labelledby="pb-tab-check" tabindex="0" hidden>
+          <h3>Check the rack height.</h3>
+          <p>For the Kenmore example, look at your current upper rack. Whether its height is adjustable changes what you need to keep.</p>
+        </div>
+        <div id="pb-panel-reuse" role="tabpanel" aria-labelledby="pb-tab-reuse" tabindex="0" hidden>
+          <h3>Keep the original rollers.</h3>
+          <p>For the fixed-height rack in this example, usable rollers transfer to the replacement. They help the new rack line up with the water feed.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pb-finder" id="finder" aria-labelledby="pb-finder-title">
+  <div class="pb-finder-inner">
+    <div class="pb-finder-copy">
+      <p class="pb-kicker">Part finder</p>
+      <h2 id="pb-finder-title">What needs replacing?</h2>
+      <p class="pb-intro">Start with the model on your appliance. We’ll walk through the details that affect the fit.</p>
+      <details class="pb-coverage" id="pb-coverage-details">
+        <summary>Browse supported models</summary>
+        <div id="pb-coverage-content"></div>
+      </details>
+    </div>
+    <div class="pb-search-card" id="pb-search-card">
+      <div class="pb-search-content">
+        <div id="pb-model-step">
+          <form id="pb-model-form">
+            <label class="pb-form-title" for="pb-model">Appliance model number</label>
+            <p class="pb-form-hint" id="pb-model-hint">Enter the full model number, including its final letters or digits.</p>
+            <input type="text" id="pb-model" name="model" required maxlength="64" autocomplete="off" spellcheck="false" autocapitalize="characters" placeholder="e.g. 665.1684991" aria-describedby="pb-model-hint">
+            <details class="pb-label-help"><summary>Where is my model label?</summary>
+              <p>Open the dishwasher door and look along the inside edge or around the frame. Use the number marked “Model” or “MOD.” The serial number identifies the individual machine.</p>
+            </details>
+            <div class="pb-optional">
+              <div><label for="pb-brand">Brand <small>(optional)</small></label>
+                <input type="text" id="pb-brand" name="brand" maxlength="64" autocomplete="off" spellcheck="false" placeholder="e.g. Kenmore"></div>
+              <div><label for="pb-part">Old part number <small>(optional)</small></label>
+                <input type="text" id="pb-part" name="part" maxlength="64" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="e.g. W11169039"></div>
+            </div>
+            <div class="pb-form-actions">
+              <button class="pb-action" type="submit">Check model</button>
+              <button type="button" class="pb-text-button pb-example" id="pb-use-example">Try the Kenmore example</button>
+            </div>
+          </form>
+          <noscript><p>Enable JavaScript to search the parts catalog.</p></noscript>
+        </div>
+        <div class="pb-match-step" id="pb-match-step" hidden></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pb-footer">
+  <a class="pb-footer-brand" href="#top" aria-label="PartBridge, back to top">PartBridge</a>
+  <div><a href="#how">How it works</a><a href="#finder">Find a part</a></div>
+</footer>
+</body></html>
