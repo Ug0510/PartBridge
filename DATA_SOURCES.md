@@ -25,3 +25,9 @@ The starter catalog uses manually reviewed factual identifiers, concise paraphra
 - Independent model and component sources support the Kenmore 665.1684993 two-hop case, Whirlpool WDT730PAHZ0 rack and adjuster, and Whirlpool WDP540HAMZ0 spray arm. [Reviewed additions and source URLs](catalog/candidates.json)
 - The discovery tool uses the documented PartAnswers API. Its two pilot results retain source attribution and the stated CC BY 4.0 license. They remain in staging pending independently verified fit and installation evidence. [API specification](https://partanswers.com/api/openapi.json) · [Staging records](staging/partanswers-dishwasher-pilot.json)
 - Retail parts sites are consulted for factual identifiers and linked evidence. Access limitations and terms make them unsuitable for unapproved bulk collection. [Whirlpool Parts terms](https://www.whirlpoolparts.com/General/Terms-Of-Use) · [Repair Clinic terms](https://www.repairclinic.com/terms-and-conditions) · [PartSelect terms](https://www.partselect.com/Terms/)
+
+## Competitive reference
+
+PartSelect offers model lookup and exploded diagrams. Appliance Part Help exposes fit levels and evidence freshness. PartBridge focuses on repair-dependent decisions, required kits or reused hardware, and evidence scoped to the exact appliance. [PartSelect help](https://www.partselect.com/help) · [Appliance Part Help methodology](https://applianceparthelp.com/methodology/)
+
+Burke America's Repair Intelligence API and Encompass's customer integration are potential licensed sources. Their public descriptions establish available services. Verify access, downstream display permission, caching limits, and redistribution rights before adding a connector. [Burke America API](https://bapg.developer.azure-api.net/) · [Encompass integration](https://solutions.encompass.com/leveraging-technology-in-parts-distribution/)

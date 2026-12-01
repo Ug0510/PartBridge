@@ -1,5 +1,7 @@
 # PartBridge hackathon submission
 
+[Live application](https://partbridge.creamyverbena4.chatgpt.site/) · [Public repository](https://github.com/Ug0510/PartBridge) · [Inspectable Relate graph](catalog/partbridge.rl)
+
 ## Description
 
 PartBridge gives homeowners a documented replacement decision for a dishwasher part. It resolves the exact model and revision, follows part supersessions in Relate, and asks the hardware questions that change what the owner needs. The result names the replacement, any additional hardware, what to keep, and the supporting source links. When the catalog cannot support a purchase decision, the app explains what to check.

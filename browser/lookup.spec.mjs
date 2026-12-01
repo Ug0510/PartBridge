@@ -5,9 +5,13 @@ const test = base.extend({
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     page.on('console', message => {
-      if (message.type() === 'error' && !message.location().url.endsWith('/favicon.ico')) {
-        errors.push(message.text());
-      }
+      if (message.type() !== 'error' || message.location().url.endsWith('/favicon.ico')) return;
+      const text = message.text();
+      // Firefox reports the managed serving layer's rejected cookie as a console error.
+      // Keep application exceptions, failed resource requests, and worker errors visible.
+      const sitesEdgeCookie = new URL(page.url()).hostname.endsWith('.chatgpt.site') &&
+        text.includes('Cookie “__cf_bm” has been rejected for invalid domain.');
+      if (!sitesEdgeCookie) errors.push(text);
     });
     await use();
     expect(errors, 'browser and worker console errors').toEqual([]);
