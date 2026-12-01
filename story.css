@@ -294,3 +294,9 @@
   .pb-listings li { grid-template-columns: 1fr; }
   .pb-stock { text-align: left; }
 }
+.pb-feedback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 18px;
+  align-items: baseline;
+}

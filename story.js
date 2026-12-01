@@ -235,7 +235,9 @@ function feedback(input, result) {
     link.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   });
-  disclosure.append(description, label, note, save);
+  const issues = externalLink('https://github.com/Ug0510/PartBridge/issues/new', 'Open a GitHub issue', 'pb-text-button');
+  disclosure.append(description, label, note, node('div', 'pb-feedback-actions'));
+  disclosure.lastElementChild.append(save, issues);
   return disclosure;
 }
 
